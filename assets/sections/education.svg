@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 155" role="img" aria-label="Education">
+    <defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090d20"/><stop offset=".55" stop-color="#141b38"/><stop offset="1" stop-color="#10122b"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#a77bff"/><stop offset=".52" stop-color="#638fff"/><stop offset="1" stop-color="#43e7ff"/></linearGradient>
+<linearGradient id="top" x2="1" y2="1"><stop stop-color="#c49aff"/><stop offset="1" stop-color="#6254d5"/></linearGradient>
+<linearGradient id="left" x2="1" y2="1"><stop stop-color="#5155bd"/><stop offset="1" stop-color="#22265e"/></linearGradient>
+<linearGradient id="right" x2="1" y2="1"><stop stop-color="#37ddff"/><stop offset="1" stop-color="#2160b5"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#6454e8" stop-opacity=".42"/><stop offset="1" stop-color="#6454e8" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#819aff" stroke-opacity=".12"/></pattern>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs><rect x="1" y="1" width="918" height="153" rx="19" fill="url(#bg)" stroke="url(#edge)" stroke-opacity=".7"/>
+    <rect x="2" y="2" width="916" height="151" rx="18" fill="url(#grid)"/>
+    <ellipse cx="790" cy="77" rx="145" ry="77" fill="url(#halo)"/>
+    <text x="30" y="30" fill="#70e7ff" font-family="Consolas,monospace" font-size="13" font-weight="700">05 / EDUCATION</text>
+    <text x="30" y="72" fill="#c4b0ff" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700">B.Tech · Computer Science and Engineering</text><text x="30" y="103" fill="#d6e3ff" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400">Sri Aurobindo Institute of Technology, Indore</text><text x="30" y="129" fill="#a9c8ff" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400">Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)</text><polygon points="765,64 800,46.5 835,64 800,81.5" fill="url(#top)" stroke="#9cb8ff" stroke-width="1.2" stroke-linejoin="round"/><polygon points="765,64 800,81.5 800,121.75 765,104.25" fill="url(#left)" stroke="#9cb8ff" stroke-width="1.2" stroke-linejoin="round"/><polygon points="800,81.5 835,64 835,104.25 800,121.75" fill="url(#right)" stroke="#9cb8ff" stroke-width="1.2" stroke-linejoin="round"/><polygon points="785,43 804,33.5 823,43 804,52.5" fill="url(#top)" stroke="#9cb8ff" stroke-width="1.2" stroke-linejoin="round"/><polygon points="785,43 804,52.5 804,74.35 785,64.85" fill="url(#left)" stroke="#9cb8ff" stroke-width="1.2" stroke-linejoin="round"/><polygon points="804,52.5 823,43 823,64.85 804,74.35" fill="url(#right)" stroke="#9cb8ff" stroke-width="1.2" stroke-linejoin="round"/></svg>

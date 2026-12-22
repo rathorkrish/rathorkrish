@@ -8,24 +8,15 @@
 
 ## About me
 
-I'm Krishna Rathor, a B.Tech Computer Science and Engineering student in Indore, India. I'm learning software development with a particular interest in cybersecurity and full-stack applications. I enjoy turning concepts into practical projects and exploring how applications can be designed with security in mind.
+<p align="center"><img src="./assets/sections/about.svg" width="100%" alt="Krishna Rathor, B.Tech CSE student in Indore. Learning software development, cybersecurity and full-stack applications, with an interest in practical, secure projects."></p>
 
 ## Current interests
 
-- Web and network security, ethical hacking fundamentals and security research
-- Full-stack development, databases and cloud computing
-- Programming, problem solving and open-source collaboration
+<p align="center"><img src="./assets/sections/interests.svg" width="100%" alt="Interests include web and network security, ethical hacking fundamentals, full-stack development, databases, cloud computing and programming."></p>
 
 ## Technical skills
 
-**Programming and tools**  
-![Java](https://img.shields.io/badge/Java-basic-6750a4?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-basic-245c91?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-343b59?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-171b32?style=for-the-badge&logo=github&logoColor=white)
-
-**Project stack · UniversCyberNexus**  
-HTML · CSS · JavaScript · Python · Flask · SQLite
+<p align="center"><img src="./assets/sections/skills.svg" width="100%" alt="Java and Python at basic level, Git and GitHub. UniversCyberNexus stack includes HTML, CSS, JavaScript, Python, Flask and SQLite."></p>
 
 ## GitHub statistics
 
@@ -37,8 +28,10 @@ HTML · CSS · JavaScript · Python · Flask · SQLite
   <img src="https://streak-stats.demolab.com?user=rathorkrish&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak">
 </p>
 
+<p align="center"><img src="./assets/sections/trophies.svg" width="100%" alt="GitHub achievements"></p>
+
 <details>
-  <summary>GitHub trophies</summary>
+  <summary>Show GitHub trophies</summary>
   <p align="center"><img src="https://github-profile-trophy.vercel.app/?username=rathorkrish&amp;theme=matrix&amp;no-frame=true&amp;column=4" alt="GitHub profile trophies"></p>
 </details>
 
@@ -54,7 +47,9 @@ The calendar updates daily through GitHub Actions. After the first run, explore 
 
 ### UniversCyberNexus (UCN)
 
-A cybersecurity education platform for courses, educational resources, security tools and video learning. Its stack includes HTML, CSS, JavaScript, Python, Flask and SQLite. Repository link to be added when available.
+<p align="center"><img src="./assets/sections/project.svg" width="100%" alt="UniversCyberNexus, a cybersecurity education platform for courses, resources, security tools and video learning."></p>
+
+Repository link to be added when available.
 
 ### Java practice
 
@@ -66,13 +61,11 @@ A cybersecurity education platform for courses, educational resources, security 
 
 ## Education
 
-**B.Tech · Computer Science and Engineering**  
-Sri Aurobindo Institute of Technology, Indore  
-Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)
+<p align="center"><img src="./assets/sections/education.svg" width="100%" alt="B.Tech Computer Science and Engineering, Sri Aurobindo Institute of Technology, Indore, RGPV."></p>
 
 ## Connect
 
-[GitHub](https://github.com/rathorkrish)
+<p align="center"><a href="https://github.com/rathorkrish"><img src="./assets/sections/connect.svg" width="100%" alt="Connect with Krishna on GitHub"></a></p>
 
 ---
 

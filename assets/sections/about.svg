@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 215" role="img" aria-label="About me">
+    <defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090d20"/><stop offset=".55" stop-color="#141b38"/><stop offset="1" stop-color="#10122b"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#a77bff"/><stop offset=".52" stop-color="#638fff"/><stop offset="1" stop-color="#43e7ff"/></linearGradient>
+<linearGradient id="top" x2="1" y2="1"><stop stop-color="#c49aff"/><stop offset="1" stop-color="#6254d5"/></linearGradient>
+<linearGradient id="left" x2="1" y2="1"><stop stop-color="#5155bd"/><stop offset="1" stop-color="#22265e"/></linearGradient>
+<linearGradient id="right" x2="1" y2="1"><stop stop-color="#37ddff"/><stop offset="1" stop-color="#2160b5"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#6454e8" stop-opacity=".42"/><stop offset="1" stop-color="#6454e8" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#819aff" stroke-opacity=".12"/></pattern>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs><rect x="1" y="1" width="918" height="213" rx="19" fill="url(#bg)" stroke="url(#edge)" stroke-opacity=".7"/>
+    <rect x="2" y="2" width="916" height="211" rx="18" fill="url(#grid)"/>
+    <ellipse cx="790" cy="107" rx="145" ry="107" fill="url(#halo)"/>
+    <text x="30" y="30" fill="#70e7ff" font-family="Consolas,monospace" font-size="13" font-weight="700">01 / ABOUT ME</text>
+    <text x="30" y="75" fill="#bda5ff" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700">Krishna Rathor</text><text x="30" y="110" fill="#7de6ff" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="600">B.Tech Computer Science &amp; Engineering · Indore, India</text><text x="30" y="148" fill="#d6e3ff" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400">Learning software development, cybersecurity and</text><text x="30" y="178" fill="#d6e3ff" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400">full-stack development through practical projects.</text><ellipse cx="793" cy="163" rx="95" ry="27" fill="none" stroke="#6589ff" stroke-opacity=".5" stroke-dasharray="4 5"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4s" repeatCount="indefinite"/><g transform="translate(790 106) scale(0.9)">
+    <path d="M0 -55L57 -35V8Q53 47 0 72Q-53 47 -57 8V-35Z" fill="url(#left)" stroke="#9cafff" stroke-width="2"/>
+    <path d="M0 -55L12 -63 69 -43 57 -35Z" fill="url(#top)"/>
+    <path d="M57 -35L69 -43V1Q65 42 12 65L0 72Q53 47 57 8Z" fill="url(#right)"/>
+    <path d="M0 -42L43 -27V7Q38 37 0 57Q-38 37 -43 7V-27Z" fill="#101c40" stroke="#56dfff" stroke-width="2"/>
+    <path d="M-19 2L-5 16 23 -15" fill="none" stroke="#74f1ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+    </g></g></svg>
